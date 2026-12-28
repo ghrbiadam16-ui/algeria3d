@@ -1,0 +1,9 @@
+{
+  "name": "الجزائر 3D - العالم المفتوح",
+  "short_name": "الجزائر 3D",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#006233"
+}
